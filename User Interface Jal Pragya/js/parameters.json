@@ -1,0 +1,83 @@
+[
+  {
+    "key": "pH",
+    "label": "pH",
+    "unit": "pH units"
+  },
+  {
+    "key": "DO",
+    "label": "Dissolved Oxygen",
+    "unit": "mg/L"
+  },
+  {
+    "key": "BOD",
+    "label": "Biochemical Oxygen Demand",
+    "unit": "mg/L"
+  },
+  {
+    "key": "Cond",
+    "label": "Electrical Conductivity",
+    "unit": "µS/cm"
+  },
+  {
+    "key": "Nitrate",
+    "label": "Nitrate",
+    "unit": "mg/L",
+    "unitTooltip": "Unit basis (as N or as NO3) not stated in the source dataset."
+  },
+  {
+    "key": "COD",
+    "label": "Chemical Oxygen Demand",
+    "unit": "mg/L"
+  },
+  {
+    "key": "TotalColi",
+    "label": "Total Coliform",
+    "unit": "MPN/100 mL"
+  },
+  {
+    "key": "FecalColi",
+    "label": "Faecal Coliform",
+    "unit": "MPN/100 mL"
+  },
+  {
+    "key": "Turbidity",
+    "label": "Turbidity",
+    "unit": "NTU"
+  },
+  {
+    "key": "TotAlk",
+    "label": "Total Alkalinity",
+    "unit": "mg/L"
+  },
+  {
+    "key": "Chloride",
+    "label": "Chloride",
+    "unit": "mg/L"
+  },
+  {
+    "key": "Sulphate",
+    "label": "Sulphate",
+    "unit": "mg/L"
+  },
+  {
+    "key": "Hardness",
+    "label": "Total Hardness as CaCO3",
+    "unit": "mg/L"
+  },
+  {
+    "key": "TDS",
+    "label": "Total Dissolved Solids",
+    "unit": "mg/L"
+  },
+  {
+    "key": "TSS",
+    "label": "Total Suspended Solids",
+    "unit": "mg/L"
+  },
+  {
+    "key": "Fluoride",
+    "label": "Fluoride",
+    "unit": "mg/L"
+  }
+]

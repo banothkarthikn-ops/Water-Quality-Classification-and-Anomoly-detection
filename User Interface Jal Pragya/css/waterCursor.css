@@ -1,0 +1,9 @@
+.water-cursor-canvas {
+  position: fixed;
+  z-index: 10000;
+  inset: 0;
+  display: block;
+  width: 100vw;
+  height: 100vh;
+  pointer-events: none;
+}

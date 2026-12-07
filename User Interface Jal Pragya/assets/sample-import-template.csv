@@ -1,0 +1,2 @@
+pH,DO,BOD,Cond,Nitrate,COD,TotalColi,FecalColi,Turbidity,TotAlk,Chloride,Sulphate,Hardness,TDS,TSS,Fluoride,station_id,station_name,year,microbiological_verified
+7.2,6.5,2.0,350.0,10.0,10.0,10.0,0.0,1.2,120.0,70.0,40.0,150.0,280.0,5.0,0.7,,Example station,2025,false
